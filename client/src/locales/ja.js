@@ -129,6 +129,29 @@ export default {
     }
   },
 
+  // Reports
+  reports: {
+    title: 'パフォーマンスレポート',
+    description: '四半期業績指標と月別トレンドを表示',
+    quarterlyPerformance: '四半期業績',
+    monthlyTrend: '月別収益トレンド',
+    monthOverMonth: '月別比較分析',
+    summaryStats: '統計概要',
+    quarter: '四半期',
+    totalOrders: '総注文数',
+    totalRevenue: '総収益',
+    avgOrderValue: '平均注文額',
+    fulfillmentRate: '履行率',
+    month: '月',
+    orders: '注文数',
+    revenue: '収益',
+    change: '変化',
+    growthRate: '成長率',
+    totalRevenueYTD: 'YTD総収益',
+    avgMonthlyRevenue: '平均月間収益',
+    bestQuarter: '最高四半期'
+  },
+
   // Finance/Spending
   finance: {
     title: '財務ダッシュボード',

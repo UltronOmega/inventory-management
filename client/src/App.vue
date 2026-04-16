@@ -1,5 +1,5 @@
 <template>
-  <div class="app" :class="{ 'sidebar-collapsed': isCollapsed, 'mobile-open': isMobileOpen }">
+  <div class="app" :class="{ 'sidebar-collapsed': isCollapsed, 'mobile-open': isMobileOpen, 'dark-mode': isDark }">
 
     <!-- SIDEBAR -->
     <aside class="sidebar">
@@ -69,8 +69,9 @@
         </svg>
       </button>
 
-      <!-- User profile + language switcher (bottom) -->
+      <!-- User profile + language switcher + theme toggle (bottom) -->
       <div class="sidebar-footer">
+        <ThemeToggle />
         <LanguageSwitcher />
         <ProfileMenu
           @show-profile-details="showProfileDetails = true"
@@ -128,11 +129,13 @@ import { useRoute } from 'vue-router'
 import { api } from './api'
 import { useAuth } from './composables/useAuth'
 import { useI18n } from './composables/useI18n'
+import { useTheme } from './composables/useTheme'
 import FilterBar from './components/FilterBar.vue'
 import ProfileMenu from './components/ProfileMenu.vue'
 import ProfileDetailsModal from './components/ProfileDetailsModal.vue'
 import TasksModal from './components/TasksModal.vue'
 import LanguageSwitcher from './components/LanguageSwitcher.vue'
+import ThemeToggle from './components/ThemeToggle.vue'
 
 export default {
   name: 'App',
@@ -141,11 +144,13 @@ export default {
     ProfileMenu,
     ProfileDetailsModal,
     TasksModal,
-    LanguageSwitcher
+    LanguageSwitcher,
+    ThemeToggle
   },
   setup() {
     const { currentUser } = useAuth()
     const { t } = useI18n()
+    const { isDark } = useTheme()
     const isCollapsed = ref(false)
     const route = useRoute()
     const isMobileOpen = ref(false)
@@ -234,7 +239,8 @@ export default {
       tasks,
       addTask,
       deleteTask,
-      toggleTask
+      toggleTask,
+      isDark
     }
   }
 }
