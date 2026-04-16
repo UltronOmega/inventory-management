@@ -769,4 +769,333 @@ tbody tr:hover { background: #f8fafc; }
     pointer-events: auto;
   }
 }
+
+/* ── DARK MODE STYLES ────────────────────────── */
+.app.dark-mode {
+  color-scheme: dark;
+}
+
+.app.dark-mode body {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app.dark-mode .main-content {
+  background: #0f172a;
+}
+
+.app.dark-mode .sidebar {
+  background: linear-gradient(135deg, #0a0f1f 0%, #0d1225 100%);
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.5);
+}
+
+.app.dark-mode .sidebar-brand {
+  border-bottom-color: rgba(71, 85, 105, 0.3);
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.02) 0%, rgba(139, 92, 246, 0.02) 100%);
+}
+
+.app.dark-mode .sidebar-brand:hover {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(139, 92, 246, 0.08) 100%);
+}
+
+.app.dark-mode .sidebar-nav {
+  color: #cbd5e1;
+}
+
+.app.dark-mode .sidebar-link {
+  color: #cbd5e1;
+  border-left-color: transparent;
+}
+
+.app.dark-mode .sidebar-link:hover {
+  background: rgba(71, 85, 105, 0.15);
+  color: #f1f5f9;
+}
+
+.app.dark-mode .sidebar-link.active {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  border-left-color: #60a5fa;
+}
+
+.app.dark-mode .sidebar-label {
+  color: #cbd5e1;
+}
+
+.app.dark-mode .sidebar-toggle {
+  color: #94a3b8;
+  border-color: rgba(71, 85, 105, 0.3);
+  background: rgba(71, 85, 105, 0.05);
+}
+
+.app.dark-mode .sidebar-toggle:hover {
+  background: rgba(71, 85, 105, 0.15);
+  color: #cbd5e1;
+  border-color: rgba(71, 85, 105, 0.5);
+}
+
+.app.dark-mode .sidebar-footer {
+  border-top-color: rgba(71, 85, 105, 0.3);
+}
+
+.app.dark-mode .mobile-menu-btn {
+  color: #94a3b8;
+}
+
+.app.dark-mode .mobile-menu-btn:hover {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.app.dark-mode .mobile-brand-name {
+  color: #f1f5f9;
+}
+
+/* Cards and general content */
+.app.dark-mode :is(.card, .stats-grid > div, .kpi-card, .stat-card, .chart-card) {
+  background: #1a2332;
+  border-color: rgba(71, 85, 105, 0.2);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.app.dark-mode .card-title,
+.app.dark-mode .card-header h3,
+.app.dark-mode h2,
+.app.dark-mode h3 {
+  color: #f1f5f9;
+}
+
+.app.dark-mode table {
+  background: #1a2332;
+  color: #e2e8f0;
+}
+
+.app.dark-mode table thead {
+  background: #0f172a;
+}
+
+.app.dark-mode table th {
+  background: #0f172a;
+  color: #94a3b8;
+  border-bottom-color: rgba(71, 85, 105, 0.3);
+}
+
+.app.dark-mode table td {
+  border-bottom-color: rgba(71, 85, 105, 0.2);
+}
+
+.app.dark-mode table tr:hover {
+  background: rgba(71, 85, 105, 0.1);
+}
+
+/* Badges and status indicators */
+.app.dark-mode .badge {
+  background: rgba(71, 85, 105, 0.2);
+  color: #cbd5e1;
+}
+
+.app.dark-mode .badge.success {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+
+.app.dark-mode .badge.warning {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+}
+
+.app.dark-mode .badge.danger {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.app.dark-mode .badge.info {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+/* Links and interactive elements */
+.app.dark-mode a {
+  color: #60a5fa;
+}
+
+.app.dark-mode a:hover {
+  color: #93c5fd;
+}
+
+/* Input fields and form elements */
+.app.dark-mode input,
+.app.dark-mode select,
+.app.dark-mode textarea {
+  background: #1a2332;
+  color: #e2e8f0;
+  border-color: rgba(71, 85, 105, 0.3);
+}
+
+.app.dark-mode input:focus,
+.app.dark-mode select:focus,
+.app.dark-mode textarea:focus {
+  border-color: #60a5fa;
+  background: #0f172a;
+}
+
+.app.dark-mode button {
+  transition: all 0.3s ease;
+}
+
+.app.dark-mode button:disabled {
+  opacity: 0.5;
+}
+
+/* Loading and error states */
+.app.dark-mode .loading {
+  color: #94a3b8;
+}
+
+.app.dark-mode .error {
+  background: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.app.dark-mode .no-data,
+.app.dark-mode .no-backlog,
+.app.dark-mode .no-tasks {
+  color: #94a3b8;
+}
+
+/* Sidebar overlay */
+.app.dark-mode .sidebar-overlay {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Filters bar */
+.app.dark-mode .filters-bar {
+  background: #1a2332;
+  border-bottom-color: rgba(71, 85, 105, 0.2);
+}
+
+.app.dark-mode .filter-group label {
+  color: #cbd5e1;
+}
+
+.app.dark-mode .filter-chip {
+  background: rgba(71, 85, 105, 0.1);
+  color: #e2e8f0;
+  border-color: rgba(71, 85, 105, 0.2);
+}
+
+.app.dark-mode .filter-chip:hover {
+  background: rgba(71, 85, 105, 0.2);
+  border-color: rgba(71, 85, 105, 0.4);
+}
+
+.app.dark-mode .filter-chip.active {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  border-color: #60a5fa;
+}
+
+/* Modal backgrounds */
+.app.dark-mode .modal-overlay {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.app.dark-mode .modal-content {
+  background: #1a2332;
+  color: #e2e8f0;
+}
+
+.app.dark-mode .modal-header {
+  border-bottom-color: rgba(71, 85, 105, 0.2);
+  background: #0f172a;
+}
+
+.app.dark-mode .modal-footer {
+  border-top-color: rgba(71, 85, 105, 0.2);
+  background: #0f172a;
+}
+
+/* Text colors */
+.app.dark-mode .text-muted {
+  color: #94a3b8;
+}
+
+.app.dark-mode .text-secondary {
+  color: #cbd5e1;
+}
+
+/* Specific component overrides */
+.app.dark-mode .page-header {
+  color: #e2e8f0;
+}
+
+.app.dark-mode .page-header p {
+  color: #94a3b8;
+}
+
+.app.dark-mode .stat-label {
+  color: #94a3b8;
+}
+
+.app.dark-mode .stat-value {
+  color: #f1f5f9;
+}
+
+.app.dark-mode .kpi-label {
+  color: #94a3b8;
+}
+
+.app.dark-mode .kpi-value {
+  color: #f1f5f9;
+}
+
+.app.dark-mode .donut-center-label {
+  fill: #94a3b8;
+}
+
+.app.dark-mode .donut-center-value {
+  fill: #f1f5f9;
+}
+
+.app.dark-mode .legend-item,
+.app.dark-mode .legend-item-compact {
+  color: #cbd5e1;
+}
+
+.app.dark-mode .h-bar-label {
+  color: #cbd5e1;
+}
+
+.app.dark-mode .bar-label {
+  color: #94a3b8;
+}
+
+/* Chart styles */
+.app.dark-mode .bar {
+  background: linear-gradient(to top, #3b82f6, #60a5fa);
+}
+
+.app.dark-mode .bar:hover {
+  background: linear-gradient(to top, #2563eb, #3b82f6);
+}
+
+/* Scrollbar styling for dark mode */
+.app.dark-mode ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.app.dark-mode ::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+.app.dark-mode ::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.5);
+  border-radius: 4px;
+}
+
+.app.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: rgba(71, 85, 105, 0.7);
+}
 </style>

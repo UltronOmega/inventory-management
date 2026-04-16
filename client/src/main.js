@@ -9,6 +9,11 @@ import Spending from './views/Spending.vue'
 import Reports from './views/Reports.vue'
 import Restocking from './views/Restocking.vue'
 
+// Initialize theme from localStorage
+const savedTheme = localStorage.getItem('app-theme') || 'light'
+document.documentElement.setAttribute('data-theme', savedTheme)
+document.body.className = savedTheme === 'dark' ? 'dark-mode' : 'light-mode'
+
 const router = createRouter({
   history: createWebHistory(),
   routes: [
